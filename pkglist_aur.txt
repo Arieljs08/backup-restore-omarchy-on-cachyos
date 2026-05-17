@@ -1,0 +1,3 @@
+discord-latest-bin
+libinput-gestures
+whatsapp-linux-desktop-bin
